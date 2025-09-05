@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "prefabPath": "/Users/reg/.gradle/caches/modules-2/files-2.1/com.google.prefab/cli/2.1.0/aa32fec809c44fa531f01dcfb739b5b3304d3050/cli-2.1.0-all.jar",
+  "packages": [
+    "/Users/reg/.gradle/caches/8.13/transforms/63ccf4c21ca1cd65859e92d2d5436eea/transformed/react-android-0.79.6-release/prefab",
+    "/Users/reg/Desktop/APPS/volcano-legends/node_modules/react-native-reanimated/android/build/intermediates/prefab_package/release/prefab",
+    "/Users/reg/Desktop/APPS/volcano-legends/node_modules/react-native-worklets/android/build/intermediates/prefab_package/release/prefab",
+    "/Users/reg/.gradle/caches/8.13/transforms/4decc54bfeea454b372920e9cbf5e496/transformed/hermes-android-0.79.6-release/prefab",
+    "/Users/reg/.gradle/caches/8.13/transforms/c3a02231cf286688117900984c064960/transformed/fbjni-0.7.0/prefab"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "617762954042",
+    "project_id": "volcano-wrath",
+    "storage_bucket": "volcano-wrath.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:617762954042:android:fbead0409fbbba4bdc8e03",
+        "android_client_info": {
+          "package_name": "com.volcanowrathhh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDP0-muIyblO-CDGd5u5G6pRs7UqqM4KtQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
